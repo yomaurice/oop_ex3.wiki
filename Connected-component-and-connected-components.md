@@ -1,0 +1,3 @@
+we start of running the dfs algo, and placing  the last node we came from to each node into a list. we then will have a list of all nodes we went through reversed. of course if we go through a node more then once  this list contains only the last directions it came from.
+we then reverse the order of the graph. once reversed, we start iterating through the list we got and running the dfs algo for that specific node. we will then get many list of nodes that are strongly connected. we place all list in one big list. we then reverse the graph to its original state.
+the connected components returns the big list. the connected component function iterats through this list looking for the list that contains the specific node and returns it.
