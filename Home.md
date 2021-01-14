@@ -1,5 +1,6 @@
 as explained shortly in the readme file, in this project we got an assignment to implement a directed weighted graph in python.
 this file will give a short abbreviation of the implementation, and tell us the main classes, methods and functions we used in order to implement it.
 the actual explanation of the classes and functions will be explained in detail in further wiki pages.
-so, as explained in readme file, 
+so, as explained in readme file, a graph is built mainly from a dictionary of nodes, and a list of edges. apart from a key, a position, a info element and weight, every node has two dictionaries: one of neighbor nodes leading from him and one of neighbor nodes leading to him. edges are built from source node, destination node, and weight. now that we have a graph, we create a type that will allow us to execute different function on this graph.
+th main functions and algorithms we used and implemented are: load and save from json file, shortest path, connected component & connected components. we did this by implementing the DFS algorithm, the Dijksra algorithm and Tarjans strongly connected components algorithm. 
    
