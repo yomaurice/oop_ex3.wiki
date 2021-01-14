@@ -1,0 +1,2 @@
+the Graph class (called DiGraph) has a few dictionary of nodes called vertices, and a list of edges. it also contains variables that keep track of amount of nodes in the graph, amount of edges in the graph and amount of "updates" (mc).
+its main methods are get_node, get_edge, add_node, add_edge, remove node, remove edge, get mc, get all neighbors going in/out of specific node and total sizes of vertices and edges. all functions are pretty self explanatory and are quite easy to read and understand.  
