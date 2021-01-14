@@ -1,1 +1,1 @@
-d
+the shortest path method is pretty simple. all it does is calls the Diakstra algorithm. once the Diaksra ran, it will then return the value assigned to the node we want the shortest path to. then it iterates through the "fathers" dict and eventually returns the shortest path length, and the nodes involved in that shortest path (in an array) 
